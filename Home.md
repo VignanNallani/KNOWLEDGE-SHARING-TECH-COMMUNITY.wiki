@@ -37,6 +37,8 @@ MIT License
 
 # 🧩 ER Diagram
 
+![ER Diagram](https://github.com/VignanNallani/KNOWLEDGE-SHARING-TECH-COMMUNITY/raw/main/images/ER_Diagram.png)
+
 This ER Diagram illustrates how core entities like `Users`, `Posts`, `Skills`, `Events`, `Mentorship`, and `Collaborations` are connected.
 
 Key points:
@@ -135,3 +137,4 @@ Includes:
 * Conclusions & future work
 
 THIS IS A PROJECT WHERE USERS CAN POST AND ANSWER QUERIES
+This platform allows users to post questions, share answers, and grow through technical discussions.
