@@ -136,5 +136,4 @@ Includes:
 * Sample queries
 * Conclusions & future work
 
-THIS IS A PROJECT WHERE USERS CAN POST AND ANSWER QUERIES
 This platform allows users to post questions, share answers, and grow through technical discussions.
